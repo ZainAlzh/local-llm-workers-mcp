@@ -28,7 +28,7 @@ When you run a frontier coding agent as the lead orchestrator alongside a fast l
 
 ## Quickstart
 
-Install and run the test suite (Linux & macOS, zero GPU or external packages required):
+Install and run the test suite (31 pytest tests including 28 subtests, Linux & macOS, zero GPU or external packages required):
 
 ```sh
 python3 -m venv .venv
