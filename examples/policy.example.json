@@ -1,0 +1,20 @@
+{
+  "read_only_globs": [
+    "benchmarks/frozen/**",
+    "migrations/immutable/**"
+  ],
+  "sealed_globs": [
+    "data/*holdout*.csv",
+    "data/*holdout*.json"
+  ],
+  "blocked_path_substrings": [
+    "/private-vault/"
+  ],
+  "blocked_command_patterns": [
+    "\\bterraform\\s+destroy\\b",
+    "\\bdocker\\s+system\\s+prune\\b"
+  ],
+  "system_rules": [
+    "Holdout datasets under data/*holdout* are sealed and must never be inspected."
+  ]
+}

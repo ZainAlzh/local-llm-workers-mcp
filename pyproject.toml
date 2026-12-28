@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-llm-workers-mcp"
+version = "0.1.0"
+description = "Zero-dependency stdio MCP server for dispatching bounded, parallel local OpenAI-compatible LLM audit and scoped-code sub-agents."
+readme = "README.md"
+license = { text = "MIT OR Apache-2.0" }
+authors = [{ name = "Zain", email = "zain@cohorra.com" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/ZainAlzh/local-llm-workers-mcp"
+Repository = "https://github.com/ZainAlzh/local-llm-workers-mcp"
+Issues = "https://github.com/ZainAlzh/local-llm-workers-mcp/issues"
+
+[project.scripts]
+local-llm-workers-mcp = "local_llm_workers_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

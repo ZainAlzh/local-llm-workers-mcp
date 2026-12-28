@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "local-llm-workers": {
+      "command": "local-llm-workers-mcp",
+      "args": [
+        "--base-url", "http://127.0.0.1:8100",
+        "--model", "default-model",
+        "--profile", "openai"
+      ],
+      "env": {
+        "LOCAL_LLM_API_KEY": ""
+      }
+    }
+  }
+}
